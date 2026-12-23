@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Installation proxy",
+    "description": "Set an HTTP proxy in Settings → Installation proxy for Git checks and package downloads during manual plugin installs and updates."
+  }
+}

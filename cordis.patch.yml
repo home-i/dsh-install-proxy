@@ -1,0 +1,6 @@
+- insert:
+    - id: dsh-install-proxy
+      name: dsh-install-proxy
+      config:
+        enabled: true
+        proxy: '127.0.0.1:10808'
