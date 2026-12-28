@@ -1,13 +1,10 @@
 {
   "name": "dsh-install-proxy",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "type": "module",
   "description": "仅在 DSH 插件管理器中手动安装或更新插件时，为 Git 和 pnpm 使用指定的 HTTP 代理。",
   "keywords": ["dsh-plugin", "deepseek-harness", "http-proxy"],
-  "engines": {
-    "dsh": "^0.3.0-rc.4"
-  },
   "exports": {
     ".": "./index.js",
     "./client": "./client.js",
